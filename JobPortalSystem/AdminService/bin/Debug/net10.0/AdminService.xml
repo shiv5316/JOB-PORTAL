@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AdminService</name>
+    </assembly>
+    <members>
+        <member name="M:AdminService.Controllers.AdminJobsController.GetModerationQueue">
+            <summary>Get jobs pending moderation.</summary>
+        </member>
+        <member name="M:AdminService.Controllers.AdminJobsController.ApproveJob(System.Guid)">
+            <summary>Approve a job listing.</summary>
+        </member>
+        <member name="M:AdminService.Controllers.AdminJobsController.FlagJob(System.Guid)">
+            <summary>Flag a job listing.</summary>
+        </member>
+        <member name="M:AdminService.Controllers.AdminReportsController.GetStats">
+            <summary>Get platform-wide stats for the admin dashboard.</summary>
+        </member>
+        <member name="M:AdminService.Controllers.AdminReportsController.GetAuditLogs(System.Nullable{System.Guid},System.String,System.Nullable{System.DateTime},System.Nullable{System.DateTime},System.Int32,System.Int32)">
+            <summary>Get paginated audit logs.</summary>
+        </member>
+        <member name="M:AdminService.Controllers.AdminReportsController.GetTransactions(System.Nullable{System.DateTime},System.Nullable{System.DateTime},System.Int32,System.Int32)">
+            <summary>Get all platform transactions.</summary>
+        </member>
+        <member name="M:AdminService.Controllers.AdminReportsController.GetRevenue(System.Nullable{System.DateTime},System.Nullable{System.DateTime})">
+            <summary>Get revenue report grouped by day with optional date range.</summary>
+        </member>
+        <member name="M:AdminService.Controllers.AdminUsersController.GetUsers(System.String,System.String,System.Int32,System.Int32)">
+            <summary>List all users (paginated).</summary>
+        </member>
+        <member name="M:AdminService.Controllers.AdminUsersController.UpdateRole(System.Guid,AdminService.Controllers.UpdateRoleRequest)">
+            <summary>Update user role.</summary>
+        </member>
+        <member name="M:AdminService.Controllers.AdminUsersController.BlockUser(System.Guid)">
+            <summary>Block a user (soft-disable).</summary>
+        </member>
+        <member name="M:AdminService.Controllers.AdminUsersController.UnblockUser(System.Guid)">
+            <summary>Unblock a user.</summary>
+        </member>
+        <member name="M:AdminService.Controllers.AdminUsersController.DeleteUser(System.Guid)">
+            <summary>Soft-delete a user (kept for compatibility).</summary>
+        </member>
+        <member name="T:AdminService.Data.Migrations.InitialCreate">
+            <inheritdoc />
+        </member>
+        <member name="M:AdminService.Data.Migrations.InitialCreate.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:AdminService.Data.Migrations.InitialCreate.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:AdminService.Data.Migrations.InitialCreate.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>

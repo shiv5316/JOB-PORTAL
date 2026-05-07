@@ -1,0 +1,5 @@
+{"@t":"2026-04-05T09:30:36.9505725Z","@mt":"User profile is available. Using '{FullName}' as key repository and Windows DPAPI to encrypt keys at rest.","FullName":"C:\\Users\\Karan\\AppData\\Local\\ASP.NET\\DataProtection-Keys","EventId":{"Id":63,"Name":"UsingProfileAsKeyRepositoryWithDPAPI"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager"}
+{"@t":"2026-04-05T09:30:38.1766064Z","@mt":"Now listening on: {address}","address":"http://localhost:5002","EventId":{"Id":14,"Name":"ListeningOnAddress"},"SourceContext":"Microsoft.Hosting.Lifetime"}
+{"@t":"2026-04-05T09:30:39.2429814Z","@mt":"Application started. Press Ctrl+C to shut down.","SourceContext":"Microsoft.Hosting.Lifetime"}
+{"@t":"2026-04-05T09:30:39.2983085Z","@mt":"Hosting environment: {EnvName}","EnvName":"Development","SourceContext":"Microsoft.Hosting.Lifetime"}
+{"@t":"2026-04-05T09:30:39.3002631Z","@mt":"Content root path: {ContentRoot}","ContentRoot":"C:\\Users\\Karan\\Desktop\\JobPortalSystem\\JobCatalogService","SourceContext":"Microsoft.Hosting.Lifetime"}

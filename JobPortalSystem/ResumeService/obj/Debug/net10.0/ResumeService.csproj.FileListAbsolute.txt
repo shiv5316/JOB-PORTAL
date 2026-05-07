@@ -1,0 +1,888 @@
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\appsettings.Development.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\appsettings.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.staticwebassets.endpoints.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Black.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-BlackItalic.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Bold.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-BoldItalic.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ExtraBold.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ExtraBoldItalic.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ExtraLight.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ExtraLightItalic.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Italic.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Light.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-LightItalic.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Medium.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-MediumItalic.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Regular.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-SemiBold.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-SemiBoldItalic.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Thin.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ThinItalic.ttf
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\OFL.txt
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.exe
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.deps.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.runtimeconfig.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.pdb
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.xml
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Azure.Core.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Azure.Identity.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\FluentValidation.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\FluentValidation.AspNetCore.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\FluentValidation.DependencyInjectionExtensions.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Humanizer.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\IPAddressRange.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.AspNetCore.MiddlewareAnalysis.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Build.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Extensions.DiagnosticAdapter.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Newtonsoft.Json.Bson.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Ocelot.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\QuestPDF.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.AspNetCore.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Extensions.Hosting.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Extensions.Logging.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Formatting.Compact.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Settings.Configuration.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Sinks.Console.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Sinks.Debug.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Sinks.File.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.ClientModel.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.CodeDom.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Formats.Nrbf.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Resources.Extensions.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Security.Permissions.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Windows.Extensions.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\linux-arm64\native\libQuestPdfSkia.so
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\linux-x64\native\libQuestPdfSkia.so
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-x64\native\QuestPdfSkia.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-x86\native\QuestPdfSkia.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.csproj.AssemblyReference.cache
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.AssemblyInfoInputs.cache
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.AssemblyInfo.cs
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.csproj.CoreCompileInputs.cache
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.MvcApplicationPartsAssemblyInfo.cs
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.MvcApplicationPartsAssemblyInfo.cache
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.sourcelink.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\scopedcss\bundle\ResumeService.styles.css
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.build.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.development.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\swae.build.ex.cache
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeSe.794AB7A5.Up2Date
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\refint\ResumeService.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.xml
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.pdb
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.genruntimeconfig.cache
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\ref\ResumeService.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.exe
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\FluentValidation.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\FluentValidation.AspNetCore.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\FluentValidation.DependencyInjectionExtensions.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Ocelot.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.AspNetCore.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Extensions.Hosting.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Extensions.Logging.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Formatting.Compact.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Settings.Configuration.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Sinks.Console.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Sinks.Debug.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Sinks.File.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\MassTransit.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\MassTransit.Abstractions.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\MassTransit.RabbitMqTransport.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\RabbitMQ.Client.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\appsettings.json
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.staticwebassets.endpoints.json
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Black.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-BlackItalic.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Bold.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-BoldItalic.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ExtraBold.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ExtraBoldItalic.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ExtraLight.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ExtraLightItalic.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Italic.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Light.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-LightItalic.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Medium.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-MediumItalic.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Regular.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-SemiBold.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-SemiBoldItalic.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Thin.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ThinItalic.ttf
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\OFL.txt
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Humanizer.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\IPAddressRange.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.AspNetCore.MiddlewareAnalysis.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Build.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Extensions.DiagnosticAdapter.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\Newtonsoft.Json.Bson.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\QuestPDF.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Formats.Nrbf.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Resources.Extensions.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Security.Permissions.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Windows.Extensions.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\linux-arm64\native\libQuestPdfSkia.so
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\linux-x64\native\libQuestPdfSkia.so
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-x64\native\QuestPdfSkia.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-x86\native\QuestPdfSkia.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.csproj.AssemblyReference.cache
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.AssemblyInfoInputs.cache
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.AssemblyInfo.cs
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.csproj.CoreCompileInputs.cache
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\scopedcss\bundle\ResumeService.styles.css
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeSe.794AB7A5.Up2Date
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\refint\ResumeService.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.xml
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.pdb
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.deps.json
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.runtimeconfig.json
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.pdb
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.xml
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.genruntimeconfig.cache
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\ref\ResumeService.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\appsettings.Development.json
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\appsettings.json
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.staticwebassets.endpoints.json
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Black.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-BlackItalic.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Bold.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-BoldItalic.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ExtraBold.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ExtraBoldItalic.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ExtraLight.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ExtraLightItalic.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Italic.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Light.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-LightItalic.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Medium.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-MediumItalic.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Regular.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-SemiBold.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-SemiBoldItalic.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Thin.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ThinItalic.ttf
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\OFL.txt
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.exe
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.deps.json
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.runtimeconfig.json
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.pdb
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.xml
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Azure.Core.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Azure.Identity.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\FluentValidation.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\FluentValidation.AspNetCore.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\FluentValidation.DependencyInjectionExtensions.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Humanizer.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\IPAddressRange.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\MassTransit.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\MassTransit.Abstractions.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\MassTransit.RabbitMqTransport.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.AspNetCore.MiddlewareAnalysis.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Build.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Extensions.DiagnosticAdapter.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Newtonsoft.Json.Bson.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Ocelot.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\QuestPDF.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\RabbitMQ.Client.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.AspNetCore.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Extensions.Hosting.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Extensions.Logging.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Formatting.Compact.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Settings.Configuration.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Sinks.Console.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Sinks.Debug.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Sinks.File.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.ClientModel.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.CodeDom.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Formats.Nrbf.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Memory.Data.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Resources.Extensions.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Security.Permissions.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Windows.Extensions.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\linux-arm64\native\libQuestPdfSkia.so
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\linux-x64\native\libQuestPdfSkia.so
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-x64\native\QuestPdfSkia.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-x86\native\QuestPdfSkia.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.csproj.AssemblyReference.cache
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.GeneratedMSBuildEditorConfig.editorconfig
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.AssemblyInfoInputs.cache
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.AssemblyInfo.cs
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.csproj.CoreCompileInputs.cache
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.MvcApplicationPartsAssemblyInfo.cs
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.MvcApplicationPartsAssemblyInfo.cache
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\scopedcss\bundle\ResumeService.styles.css
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.build.json
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.development.json
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\swae.build.ex.cache
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeSe.794AB7A5.Up2Date
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\refint\ResumeService.dll
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.xml
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.pdb
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.genruntimeconfig.cache
+D:\JobPortalBackend\JobPortalSystem\ResumeService\obj\Debug\net10.0\ref\ResumeService.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\appsettings.Development.json
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\appsettings.json
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.staticwebassets.endpoints.json
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Black.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-BlackItalic.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Bold.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-BoldItalic.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ExtraBold.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ExtraBoldItalic.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ExtraLight.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ExtraLightItalic.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Italic.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Light.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-LightItalic.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Medium.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-MediumItalic.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Regular.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-SemiBold.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-SemiBoldItalic.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-Thin.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\Lato-ThinItalic.ttf
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\LatoFont\OFL.txt
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.exe
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.deps.json
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.runtimeconfig.json
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.pdb
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ResumeService.xml
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Azure.Core.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Azure.Identity.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\FluentValidation.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\FluentValidation.AspNetCore.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\FluentValidation.DependencyInjectionExtensions.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Humanizer.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\IPAddressRange.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\MassTransit.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\MassTransit.Abstractions.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\MassTransit.RabbitMqTransport.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.AspNetCore.MiddlewareAnalysis.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Build.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Extensions.DiagnosticAdapter.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Newtonsoft.Json.Bson.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Ocelot.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\QuestPDF.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\RabbitMQ.Client.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.AspNetCore.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Extensions.Hosting.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Extensions.Logging.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Formatting.Compact.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Settings.Configuration.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Sinks.Console.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Sinks.Debug.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Serilog.Sinks.File.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.ClientModel.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.CodeDom.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Formats.Nrbf.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Memory.Data.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Resources.Extensions.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Security.Permissions.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\System.Windows.Extensions.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\linux-arm64\native\libQuestPdfSkia.so
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\linux-x64\native\libQuestPdfSkia.so
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-x64\native\QuestPdfSkia.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win-x86\native\QuestPdfSkia.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.csproj.AssemblyReference.cache
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.GeneratedMSBuildEditorConfig.editorconfig
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.AssemblyInfoInputs.cache
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.AssemblyInfo.cs
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.csproj.CoreCompileInputs.cache
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.MvcApplicationPartsAssemblyInfo.cs
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.MvcApplicationPartsAssemblyInfo.cache
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\scopedcss\bundle\ResumeService.styles.css
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.build.json
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.development.json
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\swae.build.ex.cache
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeSe.794AB7A5.Up2Date
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\refint\ResumeService.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.xml
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.pdb
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\ResumeService.genruntimeconfig.cache
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\ref\ResumeService.dll
+D:\JobPortalProject\JobPortalSystem\ResumeService\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

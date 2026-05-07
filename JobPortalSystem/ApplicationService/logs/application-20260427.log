@@ -1,0 +1,10 @@
+{"@t":"2026-04-27T04:00:08.3650605Z","@mt":"User profile is available. Using '{FullName}' as key repository and Windows DPAPI to encrypt keys at rest.","FullName":"C:\\Users\\HP\\AppData\\Local\\ASP.NET\\DataProtection-Keys","EventId":{"Id":63,"Name":"UsingProfileAsKeyRepositoryWithDPAPI"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager"}
+{"@t":"2026-04-27T04:00:09.3630036Z","@mt":"Now listening on: {address}","address":"http://localhost:5003","EventId":{"Id":14,"Name":"ListeningOnAddress"},"SourceContext":"Microsoft.Hosting.Lifetime"}
+{"@t":"2026-04-27T04:00:09.6711767Z","@mt":"Application started. Press Ctrl+C to shut down.","SourceContext":"Microsoft.Hosting.Lifetime"}
+{"@t":"2026-04-27T04:00:09.6834484Z","@mt":"Hosting environment: {EnvName}","EnvName":"Development","SourceContext":"Microsoft.Hosting.Lifetime"}
+{"@t":"2026-04-27T04:00:09.6902794Z","@mt":"Content root path: {ContentRoot}","ContentRoot":"D:\\JobPortalBackend\\JobPortalSystem\\ApplicationService","SourceContext":"Microsoft.Hosting.Lifetime"}
+{"@t":"2026-04-27T17:03:49.3384588Z","@mt":"User profile is available. Using '{FullName}' as key repository and Windows DPAPI to encrypt keys at rest.","FullName":"C:\\Users\\HP\\AppData\\Local\\ASP.NET\\DataProtection-Keys","EventId":{"Id":63,"Name":"UsingProfileAsKeyRepositoryWithDPAPI"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager"}
+{"@t":"2026-04-27T17:03:49.9456835Z","@mt":"Now listening on: {address}","address":"http://localhost:5003","EventId":{"Id":14,"Name":"ListeningOnAddress"},"SourceContext":"Microsoft.Hosting.Lifetime"}
+{"@t":"2026-04-27T17:03:50.5189455Z","@mt":"Application started. Press Ctrl+C to shut down.","SourceContext":"Microsoft.Hosting.Lifetime"}
+{"@t":"2026-04-27T17:03:50.5216571Z","@mt":"Hosting environment: {EnvName}","EnvName":"Development","SourceContext":"Microsoft.Hosting.Lifetime"}
+{"@t":"2026-04-27T17:03:50.5268150Z","@mt":"Content root path: {ContentRoot}","ContentRoot":"D:\\JobPortalBackend\\JobPortalSystem\\ApplicationService","SourceContext":"Microsoft.Hosting.Lifetime"}

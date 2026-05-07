@@ -1,0 +1,264 @@
+<div class="landing-page">
+
+  <!-- ── NAV ── -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a routerLink="/" class="nav-logo">
+        <div class="logo-icon">
+          <svg width="28" height="28" viewBox="0 0 48 48" fill="none">
+            <rect width="48" height="48" rx="14" fill="rgba(255,255,255,0.15)"/>
+            <path d="M14 34V18l10-7 10 7v16H28V26h-8v8H14z" fill="white" stroke="white" stroke-width="1.5" stroke-linejoin="round"/>
+            <circle cx="24" cy="22" r="3" fill="rgba(99,102,241,0.6)" stroke="white" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <span class="logo-text">Job Portal</span>
+      </a>
+      <div class="nav-actions">
+        @if (dashboardRoute()) {
+          <a [routerLink]="dashboardRoute()" class="nav-cta" id="nav-dashboard">
+            {{ roleLabel() }}
+          </a>
+        } @else {
+          <a routerLink="/auth/login" class="nav-link" id="nav-login">Sign in</a>
+          <a routerLink="/auth/register" mat-flat-button class="nav-cta" id="nav-register">Get started</a>
+        }
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-shape hero-shape-1"></div>
+      <div class="hero-shape hero-shape-2"></div>
+      <div class="hero-shape hero-shape-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <mat-icon class="badge-icon">bolt</mat-icon>
+        <span>Your career starts here</span>
+      </div>
+      <h1 class="hero-title">
+        Find your dream job<br/>
+        <span class="hero-title-accent">or hire top talent</span>
+      </h1>
+      <p class="hero-subtitle">
+        Connect with thousands of opportunities. Whether you're looking for your next role
+        or building your team, Job Portal makes it effortless.
+      </p>
+      <div class="hero-ctas">
+        @if (currentUser()?.role === 'JobSeeker') {
+          <a routerLink="/seeker/jobs" class="cta-primary" id="hero-seeker-cta">
+            <mat-icon>search</mat-icon>
+            Find jobs
+          </a>
+        } @else {
+          <a routerLink="/auth/login/seeker" class="cta-primary" id="hero-seeker-cta">
+            <mat-icon>search</mat-icon>
+            Find jobs
+          </a>
+        }
+        @if (currentUser()?.role === 'Recruiter') {
+          <a routerLink="/recruiter/jobs/new" class="cta-secondary" id="hero-recruiter-cta">
+            <mat-icon>business</mat-icon>
+            Post a job
+          </a>
+        } @else {
+          <a routerLink="/auth/login/recruiter" class="cta-secondary" id="hero-recruiter-cta">
+            <mat-icon>business</mat-icon>
+            Post a job
+          </a>
+        }
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">10K+</span>
+          <span class="stat-lbl">Active Jobs</span>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat">
+          <span class="stat-num">5K+</span>
+          <span class="stat-lbl">Companies</span>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat">
+          <span class="stat-num">50K+</span>
+          <span class="stat-lbl">Job Seekers</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ROLES ── -->
+  <section class="roles-section">
+    <div class="section-inner">
+      <div class="section-header">
+        <h2 class="section-title">Who are you?</h2>
+        <p class="section-subtitle">Choose your path and get started in seconds</p>
+      </div>
+      <div class="role-cards">
+
+        <!-- Job Seeker -->
+        <div class="role-card seeker-card">
+          <div class="role-card-icon seeker-icon">
+            <mat-icon>work_outline</mat-icon>
+          </div>
+          <h3 class="role-card-title">Job Seeker</h3>
+          <p class="role-card-desc">Browse thousands of jobs, build your resume, and track your applications all in one place.</p>
+          <ul class="role-features">
+            <li><mat-icon class="feat-icon">check_circle</mat-icon> Smart job search & filters</li>
+            <li><mat-icon class="feat-icon">check_circle</mat-icon> Resume builder</li>
+            <li><mat-icon class="feat-icon">check_circle</mat-icon> Application tracking</li>
+            <li><mat-icon class="feat-icon">check_circle</mat-icon> Real-time notifications</li>
+          </ul>
+          <div class="role-card-actions">
+            <a routerLink="/auth/register" class="role-btn role-btn-primary" id="seeker-register">
+              <span>Sign up as Seeker</span>
+              <mat-icon>arrow_forward</mat-icon>
+            </a>
+            <a routerLink="/auth/login/seeker" class="role-btn role-btn-ghost" id="seeker-login">Sign in</a>
+          </div>
+        </div>
+
+        <!-- Recruiter -->
+        <div class="role-card recruiter-card featured-card">
+          <div class="featured-badge">Most Popular</div>
+          <div class="role-card-icon recruiter-icon">
+            <mat-icon>business</mat-icon>
+          </div>
+          <h3 class="role-card-title">Recruiter</h3>
+          <p class="role-card-desc">Post jobs, manage candidates through a visual pipeline, and find the perfect hire faster.</p>
+          <ul class="role-features">
+            <li><mat-icon class="feat-icon">check_circle</mat-icon> Job posting & management</li>
+            <li><mat-icon class="feat-icon">check_circle</mat-icon> Kanban hiring pipeline</li>
+            <li><mat-icon class="feat-icon">check_circle</mat-icon> Candidate profiles</li>
+            <li><mat-icon class="feat-icon">check_circle</mat-icon> Wallet & transactions</li>
+          </ul>
+          <div class="role-card-actions">
+            <a routerLink="/auth/register" class="role-btn role-btn-recruiter" id="recruiter-register">
+              <span>Sign up as Recruiter</span>
+              <mat-icon>arrow_forward</mat-icon>
+            </a>
+            <a routerLink="/auth/login/recruiter" class="role-btn role-btn-ghost" id="recruiter-login">Sign in</a>
+          </div>
+        </div>
+
+        <!-- Admin -->
+        <div class="role-card admin-card">
+          <div class="role-card-icon admin-icon">
+            <mat-icon>admin_panel_settings</mat-icon>
+          </div>
+          <h3 class="role-card-title">Admin</h3>
+          <p class="role-card-desc">Manage users, moderate job listings, and access revenue reports and platform analytics.</p>
+          <ul class="role-features">
+            <li><mat-icon class="feat-icon">check_circle</mat-icon> User management</li>
+            <li><mat-icon class="feat-icon">check_circle</mat-icon> Job moderation</li>
+            <li><mat-icon class="feat-icon">check_circle</mat-icon> Revenue reports</li>
+            <li><mat-icon class="feat-icon">check_circle</mat-icon> Audit logs</li>
+          </ul>
+          <div class="role-card-actions">
+            <a routerLink="/auth/login/admin" class="role-btn role-btn-admin" id="admin-login">
+              <span>Admin sign in</span>
+              <mat-icon>arrow_forward</mat-icon>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FEATURES ── -->
+  <section class="features-section">
+    <div class="section-inner">
+      <div class="section-header">
+        <h2 class="section-title">Everything you need</h2>
+        <p class="section-subtitle">A complete platform built for modern hiring</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feature-icon-wrap purple">
+            <mat-icon>search</mat-icon>
+          </div>
+          <h4 class="feature-title">Smart Search</h4>
+          <p class="feature-desc">Filter by role, location, salary, and more to find exactly what you're looking for.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrap blue">
+            <mat-icon>description</mat-icon>
+          </div>
+          <h4 class="feature-title">Resume Builder</h4>
+          <p class="feature-desc">Create a professional resume with our guided builder and stand out from the crowd.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrap green">
+            <mat-icon>view_kanban</mat-icon>
+          </div>
+          <h4 class="feature-title">Hiring Pipeline</h4>
+          <p class="feature-desc">Manage candidates visually with a drag-and-drop Kanban board for every job.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrap orange">
+            <mat-icon>notifications_active</mat-icon>
+          </div>
+          <h4 class="feature-title">Real-time Alerts</h4>
+          <p class="feature-desc">Get instant notifications on application updates, messages, and new opportunities.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrap pink">
+            <mat-icon>account_balance_wallet</mat-icon>
+          </div>
+          <h4 class="feature-title">Wallet & Payments</h4>
+          <p class="feature-desc">Manage job posting credits and track all transactions in one secure place.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrap teal">
+            <mat-icon>bar_chart</mat-icon>
+          </div>
+          <h4 class="feature-title">Analytics</h4>
+          <p class="feature-desc">Detailed reports and insights to help admins and recruiters make better decisions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA BANNER ── -->
+  <section class="cta-banner">
+    <div class="cta-banner-inner">
+      <h2 class="cta-banner-title">Ready to get started?</h2>
+      <p class="cta-banner-sub">Join thousands of professionals already using Job Portal.</p>
+      <div class="cta-banner-actions">
+        <a routerLink="/auth/register" class="cta-primary" id="footer-cta-register">
+          <mat-icon>person_add</mat-icon>
+          Create free account
+        </a>
+        <a routerLink="/auth/login" class="cta-outline" id="footer-cta-login">
+          Sign in
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <div class="logo-icon small">
+          <svg width="20" height="20" viewBox="0 0 48 48" fill="none">
+            <rect width="48" height="48" rx="14" fill="rgba(255,255,255,0.15)"/>
+            <path d="M14 34V18l10-7 10 7v16H28V26h-8v8H14z" fill="white" stroke="white" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <span class="logo-text">Job Portal</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 Job Portal. All rights reserved.</p>
+      <div class="footer-links">
+        <a routerLink="/" class="footer-link">Home</a>
+        <a href="mailto:contact@jobportal.com" class="footer-link">Contact</a>
+        <a routerLink="/auth/login/seeker" class="footer-link">For Job Seekers</a>
+        <a routerLink="/auth/login/recruiter" class="footer-link">For Recruiters</a>
+      </div>
+    </div>
+  </footer>
+
+</div>

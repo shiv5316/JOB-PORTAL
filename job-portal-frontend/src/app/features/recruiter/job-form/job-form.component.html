@@ -1,0 +1,271 @@
+<app-page-header
+  [title]="jobId() ? 'Edit Job Listing' : 'Post a New Job'"
+  [subtitle]="jobId() ? 'Update your job listing details' : 'Fill in the details below'"
+  [breadcrumbs]="[{ label: 'My Jobs', route: '/recruiter/jobs' }, { label: jobId() ? 'Edit' : 'New Job' }]"
+/>
+
+@if (loadingJob()) {
+  <div class="skeleton-wrap">
+    <div class="skeleton pulse"></div>
+    <div class="skeleton pulse"></div>
+  </div>
+
+} @else if (jobId()) {
+  <!-- ── EDIT MODE ── -->
+  <div class="form-container">
+    <form [formGroup]="jobForm" (ngSubmit)="submitJob()" class="wizard-form">
+      <div class="form-section">
+        <h3 class="section-label"><mat-icon class="section-icon">work</mat-icon>Job Details</h3>
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Job Title *</mat-label>
+          <mat-icon matPrefix class="field-prefix">badge</mat-icon>
+          <input matInput formControlName="title" placeholder="e.g. Senior Frontend Developer" />
+          @if (jobForm.get('title')?.invalid && jobForm.get('title')?.touched) {
+            <mat-error>Title is required.</mat-error>
+          }
+        </mat-form-field>
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Description *</mat-label>
+          <textarea matInput formControlName="description" rows="7"
+            placeholder="Describe the role, responsibilities, and requirements..."></textarea>
+          @if (jobForm.get('description')?.invalid && jobForm.get('description')?.touched) {
+            <mat-error>Description is required.</mat-error>
+          }
+        </mat-form-field>
+        <div class="form-row">
+          <mat-form-field appearance="outline" class="flex-field">
+            <mat-label>Location *</mat-label>
+            <mat-icon matPrefix class="field-prefix">pin_drop</mat-icon>
+            <input matInput formControlName="location" placeholder="e.g. Bangalore, India" />
+            @if (jobForm.get('location')?.invalid && jobForm.get('location')?.touched) {
+              <mat-error>Location is required.</mat-error>
+            }
+          </mat-form-field>
+          <mat-form-field appearance="outline" class="flex-field">
+            <mat-label>Job Type *</mat-label>
+            <mat-select formControlName="jobType">
+              <mat-option value="FullTime">Full Time</mat-option>
+              <mat-option value="PartTime">Part Time</mat-option>
+              <mat-option value="Contract">Contract</mat-option>
+              <mat-option value="Remote">Remote</mat-option>
+            </mat-select>
+            @if (jobForm.get('jobType')?.invalid && jobForm.get('jobType')?.touched) {
+              <mat-error>Job type is required.</mat-error>
+            }
+          </mat-form-field>
+        </div>
+        <div class="form-row">
+          <mat-form-field appearance="outline" class="flex-field">
+            <mat-label>Min Salary (₹)</mat-label>
+            <input matInput type="number" formControlName="salaryMin" placeholder="e.g. 500000" />
+          </mat-form-field>
+          <mat-form-field appearance="outline" class="flex-field">
+            <mat-label>Max Salary (₹)</mat-label>
+            <input matInput type="number" formControlName="salaryMax" placeholder="e.g. 1200000" />
+          </mat-form-field>
+        </div>
+        @if (jobForm.errors?.['salaryRange']) {
+          <p class="salary-error">Min salary cannot exceed max salary.</p>
+        }
+      </div>
+      @if (formError()) {
+        <div class="error-banner"><mat-icon>error_outline</mat-icon>{{ formError() }}</div>
+      }
+      <div class="form-actions">
+        <button mat-stroked-button type="button" (click)="discard()" class="discard-btn">
+          <mat-icon>close</mat-icon> Discard
+        </button>
+        <button mat-flat-button type="submit" [disabled]="submitting() || jobForm.invalid" class="submit-btn">
+          @if (submitting()) { <mat-spinner diameter="20" class="btn-spinner"></mat-spinner> Saving... }
+          @else { <mat-icon>save</mat-icon> Update Job }
+        </button>
+      </div>
+    </form>
+  </div>
+
+} @else if (step() === 1) {
+  <!-- ── STEP 1: Company ── -->
+  <div class="form-container">
+    <div class="steps-bar">
+      <div class="step active"><div class="step-dot">1</div><span>Company</span></div>
+      <div class="step-line"></div>
+      <div class="step"><div class="step-dot">2</div><span>Job Details</span></div>
+    </div>
+
+    @if (loadingCompanies()) {
+      <div class="skeleton pulse" style="height:80px;margin-bottom:1rem"></div>
+    } @else if (myCompanies().length > 0) {
+      <div class="form-section">
+        <h3 class="section-label"><mat-icon class="section-icon">business</mat-icon>Select a Company</h3>
+        <div class="company-list">
+          @for (c of myCompanies(); track c.id) {
+            <div class="company-option" [class.selected]="selectedCompany()?.id === c.id" (click)="selectCompany(c)">
+              <div class="company-avatar">{{ (c.name || '?').charAt(0).toUpperCase() }}</div>
+              <div class="company-option-info">
+                <span class="company-option-name">{{ c.name || 'Unnamed Company' }}</span>
+                @if (c.industry) { <span class="company-option-meta">{{ c.industry }}</span> }
+              </div>
+              @if (selectedCompany()?.id === c.id) {
+                <mat-icon class="check-icon">check_circle</mat-icon>
+              }
+            </div>
+          }
+        </div>
+        @if (selectedCompany()) {
+          <div class="step1-actions">
+            <button mat-flat-button class="submit-btn" (click)="goToStep2()">
+              Continue with {{ selectedCompany()!.name }}
+              <mat-icon>arrow_forward</mat-icon>
+            </button>
+          </div>
+        }
+        <div class="or-divider"><span>or create a new company</span></div>
+      </div>
+    }
+
+    <div class="form-section">
+      <h3 class="section-label">
+        <mat-icon class="section-icon">add_business</mat-icon>
+        {{ myCompanies().length > 0 ? 'New Company' : 'Create Your Company' }}
+      </h3>
+      <form [formGroup]="companyForm" (ngSubmit)="createAndContinue()" class="wizard-form">
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Company Name *</mat-label>
+          <mat-icon matPrefix class="field-prefix">badge</mat-icon>
+          <input matInput formControlName="name" placeholder="e.g. Acme Corp" />
+          @if (companyForm.get('name')?.invalid && companyForm.get('name')?.touched) {
+            <mat-error>Company name is required.</mat-error>
+          }
+        </mat-form-field>
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Description</mat-label>
+          <textarea matInput formControlName="description" rows="3"
+            placeholder="Describe your company, culture, and mission..."></textarea>
+        </mat-form-field>
+        <div class="form-row">
+          <mat-form-field appearance="outline" class="flex-field">
+            <mat-label>Industry</mat-label>
+            <mat-icon matPrefix class="field-prefix">category</mat-icon>
+            <input matInput formControlName="industry" placeholder="e.g. Technology" />
+          </mat-form-field>
+          <mat-form-field appearance="outline" class="flex-field">
+            <mat-label>Location</mat-label>
+            <mat-icon matPrefix class="field-prefix">location_on</mat-icon>
+            <input matInput formControlName="location" placeholder="e.g. Bangalore, India" />
+          </mat-form-field>
+        </div>
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Website</mat-label>
+          <mat-icon matPrefix class="field-prefix">language</mat-icon>
+          <input matInput formControlName="website" placeholder="https://example.com" />
+        </mat-form-field>
+        @if (companyError()) {
+          <div class="error-banner"><mat-icon>error_outline</mat-icon>{{ companyError() }}</div>
+        }
+        <div class="form-actions">
+          <button mat-stroked-button type="button" (click)="discard()" class="discard-btn">
+            <mat-icon>close</mat-icon> Cancel
+          </button>
+          <button mat-flat-button type="submit" [disabled]="creatingCompany() || companyForm.invalid" class="submit-btn">
+            @if (creatingCompany()) { <mat-spinner diameter="20" class="btn-spinner"></mat-spinner> Creating... }
+            @else { <mat-icon>arrow_forward</mat-icon> Create & Continue }
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+} @else {
+  <!-- ── STEP 2: Job Details ── -->
+  <div class="form-container">
+    <div class="steps-bar">
+      <div class="step done" (click)="step.set(1)" style="cursor:pointer">
+        <div class="step-dot done-dot"><mat-icon style="font-size:14px;width:14px;height:14px">check</mat-icon></div>
+        <span>Company</span>
+      </div>
+      <div class="step-line done-line"></div>
+      <div class="step active"><div class="step-dot">2</div><span>Job Details</span></div>
+    </div>
+
+    <div class="selected-company-chip">
+      <div class="company-avatar small">{{ (selectedCompany()?.name || '?').charAt(0).toUpperCase() }}</div>
+      <span>{{ selectedCompany()?.name }}</span>
+      <button type="button" class="change-btn" (click)="step.set(1)">Change</button>
+    </div>
+
+    <form [formGroup]="jobForm" (ngSubmit)="submitJob()" class="wizard-form">
+      <div class="form-section">
+        <h3 class="section-label"><mat-icon class="section-icon">work</mat-icon>Job Details</h3>
+
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Job Title *</mat-label>
+          <mat-icon matPrefix class="field-prefix">badge</mat-icon>
+          <input matInput formControlName="title" placeholder="e.g. Senior Frontend Developer" />
+          @if (jobForm.get('title')?.invalid && jobForm.get('title')?.touched) {
+            <mat-error>Title is required.</mat-error>
+          }
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Description *</mat-label>
+          <textarea matInput formControlName="description" rows="7"
+            placeholder="Describe the role, responsibilities, and requirements..."></textarea>
+          @if (jobForm.get('description')?.invalid && jobForm.get('description')?.touched) {
+            <mat-error>Description is required.</mat-error>
+          }
+        </mat-form-field>
+
+        <div class="form-row">
+          <mat-form-field appearance="outline" class="flex-field">
+            <mat-label>Location *</mat-label>
+            <mat-icon matPrefix class="field-prefix">pin_drop</mat-icon>
+            <input matInput formControlName="location" placeholder="e.g. Bangalore, India" />
+            @if (jobForm.get('location')?.invalid && jobForm.get('location')?.touched) {
+              <mat-error>Location is required.</mat-error>
+            }
+          </mat-form-field>
+          <mat-form-field appearance="outline" class="flex-field">
+            <mat-label>Job Type *</mat-label>
+            <mat-select formControlName="jobType">
+              <mat-option value="FullTime">Full Time</mat-option>
+              <mat-option value="PartTime">Part Time</mat-option>
+              <mat-option value="Contract">Contract</mat-option>
+              <mat-option value="Remote">Remote</mat-option>
+            </mat-select>
+            @if (jobForm.get('jobType')?.invalid && jobForm.get('jobType')?.touched) {
+              <mat-error>Job type is required.</mat-error>
+            }
+          </mat-form-field>
+        </div>
+
+        <div class="form-row">
+          <mat-form-field appearance="outline" class="flex-field">
+            <mat-label>Min Salary (₹)</mat-label>
+            <input matInput type="number" formControlName="salaryMin" placeholder="e.g. 500000" />
+          </mat-form-field>
+          <mat-form-field appearance="outline" class="flex-field">
+            <mat-label>Max Salary (₹)</mat-label>
+            <input matInput type="number" formControlName="salaryMax" placeholder="e.g. 1200000" />
+          </mat-form-field>
+        </div>
+
+        @if (jobForm.errors?.['salaryRange']) {
+          <p class="salary-error">Min salary cannot exceed max salary.</p>
+        }
+      </div>
+
+      @if (formError()) {
+        <div class="error-banner"><mat-icon>error_outline</mat-icon>{{ formError() }}</div>
+      }
+      <div class="form-actions">
+        <button mat-stroked-button type="button" (click)="step.set(1)" class="discard-btn">
+          <mat-icon>arrow_back</mat-icon> Back
+        </button>
+        <button mat-flat-button type="submit" [disabled]="submitting() || jobForm.invalid" class="submit-btn">
+          @if (submitting()) { <mat-spinner diameter="20" class="btn-spinner"></mat-spinner> Posting... }
+          @else { <mat-icon>publish</mat-icon> Post Job }
+        </button>
+      </div>
+    </form>
+  </div>
+}

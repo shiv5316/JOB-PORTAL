@@ -1,0 +1,263 @@
+================================================================================
+                           JOB PORTAL SYSTEM - API REFERENCE
+================================================================================
+
+Base URL (Gateway): http://localhost:5000/gateway
+Global Rate Limit: 100 requests per minute
+
+--------------------------------------------------------------------------------
+1. IDENTITY SERVICE (Port: 5001)
+--------------------------------------------------------------------------------
+Base Route: /auth
+
+POST /auth/register
+  Summary: Register a new JobSeeker or Recruiter account.
+  Body: { email, password, role }
+
+GET /auth/verify-email?token={token}
+  Summary: Verify email address using token.
+
+POST /auth/login
+  Summary: Login with email/password. Returns JWT access and refresh tokens.
+  Body: { email, password }
+
+POST /auth/refresh-token
+  Summary: Rotate refresh token for new access/refresh tokens.
+  Body: { refreshToken }
+
+POST /auth/logout
+  Summary: Revokes session and adds JWT JTI to blocklist.
+  Auth: Bearer Token Required
+
+POST /auth/forgot-password
+  Summary: Send password reset email.
+  Body: { email }
+
+POST /auth/reset-password
+  Summary: Reset password using token.
+  Body: { token, newPassword }
+
+GET /auth/me
+  Summary: Get current user profile.
+  Auth: Bearer Token Required
+
+PUT /auth/me
+  Summary: Update current user profile (display name).
+  Auth: Bearer Token Required
+  Body: { displayName }
+
+GET /auth/public-key
+  Summary: Get RSA public key in PEM format for JWT validation.
+
+--------------------------------------------------------------------------------
+2. JOB CATALOG SERVICE (Port: 5002)
+--------------------------------------------------------------------------------
+Base Routes: /jobs, /companies
+
+[JOBS]
+GET /jobs/search
+  Summary: Search jobs via Elasticsearch.
+  Query Params: q, location, jobType, salaryMin, salaryMax, page, limit
+
+GET /jobs/{jobId}
+  Summary: Get job detail by ID.
+
+GET /jobs/company/{companyId}
+  Summary: Get all approved jobs for a specific company.
+
+POST /jobs
+  Summary: Post a new job listing.
+  Auth: Recruiter Only
+  Body: { companyId, title, description, location, jobType, salaryMin, salaryMax }
+
+PUT /jobs/{jobId}
+  Summary: Update a job listing.
+  Auth: Recruiter (Owner Only)
+  Body: { title, description, location, jobType, salaryMin, salaryMax }
+
+PATCH /jobs/{jobId}/status
+  Summary: Update job moderation status.
+  Auth: Admin Only
+  Body: { status }
+
+[COMPANIES]
+GET /companies/{companyId}
+  Summary: Get company profile.
+
+GET /companies/{companyId}/reviews
+  Summary: Get approved reviews for a company.
+
+POST /companies/{companyId}/reviews
+  Summary: Submit a company review.
+  Auth: JobSeeker Only
+  Body: { rating, comment }
+
+POST /companies
+  Summary: Create a new company.
+  Auth: Recruiter, Admin
+  Body: { name, description, website, logoUrl, industry, location }
+
+--------------------------------------------------------------------------------
+3. APPLICATION SERVICE (Port: 5003)
+--------------------------------------------------------------------------------
+Base Route: /applications
+
+POST /applications
+  Summary: Apply to a job.
+  Auth: JobSeeker Only
+  Body: { jobId, coverLetter }
+
+GET /applications/my
+  Summary: Get current user's job applications.
+  Auth: JobSeeker Only
+
+GET /applications/{applicationId}
+  Summary: Get specific application details.
+  Auth: Authorized User
+
+GET /applications/job/{jobId}
+  Summary: Get all applications for a specific job.
+  Auth: Recruiter Only
+  Query Params: status, shortlisted
+
+PATCH /applications/{applicationId}/status
+  Summary: Update application status (e.g., Interviewing, Rejected).
+  Auth: Recruiter Only
+  Body: { newStatus }
+
+PATCH /applications/{applicationId}/shortlist
+  Summary: Shortlist a candidate.
+  Auth: Recruiter Only
+
+DELETE /applications/{applicationId}
+  Summary: Withdraw application (only if in 'Submitted' state).
+  Auth: JobSeeker Only
+
+--------------------------------------------------------------------------------
+4. RESUME SERVICE (Port: 5004)
+--------------------------------------------------------------------------------
+Base Route: /resumes
+
+GET /resumes/templates
+  Summary: Get list of available resume templates (Classic, Modern, etc).
+
+GET /resumes/my
+  Summary: Get list of current user's resumes.
+  Auth: JobSeeker Only
+
+POST /resumes
+  Summary: Create a new resume with full details.
+  Auth: JobSeeker Only
+  Body: { title, summary, templateId, educations[], experiences[], skills[], projects[], certifications[] }
+
+PUT /resumes/{resumeId}
+  Summary: Update an existing resume.
+  Auth: JobSeeker (Owner Only)
+  Body: { title, summary, templateId, educations[], experiences[], skills[], projects[], certifications[] }
+
+GET /resumes/{resumeId}/pdf
+  Summary: Download resume as PDF.
+  Auth: JobSeeker (Owner Only)
+
+POST /resumes/{resumeId}/unlock
+  Summary: Request to unlock a candidate's resume (points deducted).
+  Auth: Recruiter Only
+
+GET /resumes/unlock-status/{unlockRequestId}
+  Summary: Check the status of a resume unlock request.
+  Auth: Recruiter Only
+
+GET /resumes/{resumeId}/view
+  Summary: View full resume details if unlocked.
+  Auth: Recruiter Only
+
+--------------------------------------------------------------------------------
+5. PAYMENT SERVICE (Port: 5005)
+--------------------------------------------------------------------------------
+Base Route: /payments
+
+GET /payments/wallet/balance
+  Summary: Get current wallet balance in points.
+  Auth: Recruiter Only
+
+POST /payments/wallet/purchase
+  Summary: Initiate point purchase via Razorpay.
+  Auth: Recruiter Only
+  Body: { amountInPaise }
+
+POST /payments/wallet/verify-payment
+  Summary: Verify Razorpay payment signature and credit points.
+  Auth: Recruiter Only
+  Body: { orderId, paymentId, signature, amountInPaise }
+
+POST /payments/wallet/add-points
+  Summary: Manually add points (used by system or admin).
+  Auth: Recruiter, Admin
+
+POST /payments/wallet/webhook
+  Summary: Razorpay webhook for capturing successful payments.
+
+POST /payments/wallet/unlock-contact
+  Summary: Deduct points to unlock job seeker contact info.
+  Auth: Recruiter Only
+  Body: { jobSeekerId }
+
+GET /payments/wallet/transactions
+  Summary: Get transaction history for current recruiter.
+  Auth: Recruiter Only
+
+GET /payments/admin/transactions
+  Summary: Get all system transactions.
+  Auth: Admin Only
+
+GET /payments/admin/revenue
+  Summary: Get platform revenue report.
+  Auth: Admin Only
+
+--------------------------------------------------------------------------------
+6. ADMIN SERVICE (Port: 5006)
+--------------------------------------------------------------------------------
+Base Route: /admin
+
+GET /admin/users
+  Summary: List all users in the system.
+  Auth: Admin Only
+  Query Params: role, search, page, limit
+
+PUT /admin/users/{userId}/role
+  Summary: Update a user's role (JobSeeker, Recruiter, Admin).
+  Auth: Admin Only
+  Body: { role }
+
+DELETE /admin/users/{userId}
+  Summary: Soft-delete a user account.
+  Auth: Admin Only
+
+GET /admin/jobs/moderation-queue
+  Summary: Get list of jobs pending approval.
+  Auth: Admin Only
+
+POST /admin/jobs/{jobId}/approve
+  Summary: Approve a pending job listing.
+  Auth: Admin Only
+
+POST /admin/jobs/{jobId}/flag
+  Summary: Flag/Reject a job listing.
+  Auth: Admin Only
+
+GET /admin/audit-logs
+  Summary: Get paginated system audit logs.
+  Auth: Admin Only
+  Query Params: adminId, action, from, to, page, limit
+
+GET /admin/reports/transactions
+  Summary: Get all platform financial transactions.
+  Auth: Admin Only
+
+GET /admin/reports/revenue
+  Summary: Get revenue report grouped by period (day, week, month).
+  Auth: Admin Only
+  Query Params: period
+
+================================================================================
+Generated on: 2026-04-27

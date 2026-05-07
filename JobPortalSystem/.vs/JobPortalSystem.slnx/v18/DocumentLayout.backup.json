@@ -1,0 +1,192 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\JobPortalProject\\JobPortalSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F465746A-A2E0-0013-6EA6-B03BA41B90F2}|AdminService\\AdminService.csproj|d:\\jobportalproject\\jobportalsystem\\adminservice\\data\\admindbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F465746A-A2E0-0013-6EA6-B03BA41B90F2}|AdminService\\AdminService.csproj|solutionrelative:adminservice\\data\\admindbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|d:\\jobportalproject\\jobportalsystem\\apigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097373CB-FAA3-AD67-6941-D37DAD80B750}|JobCatalogService\\JobCatalogService.csproj|d:\\jobportalproject\\jobportalsystem\\jobcatalogservice\\controllers\\jobscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097373CB-FAA3-AD67-6941-D37DAD80B750}|JobCatalogService\\JobCatalogService.csproj|solutionrelative:jobcatalogservice\\controllers\\jobscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097373CB-FAA3-AD67-6941-D37DAD80B750}|JobCatalogService\\JobCatalogService.csproj|d:\\jobportalproject\\jobportalsystem\\jobcatalogservice\\controllers\\companiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097373CB-FAA3-AD67-6941-D37DAD80B750}|JobCatalogService\\JobCatalogService.csproj|solutionrelative:jobcatalogservice\\controllers\\companiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097373CB-FAA3-AD67-6941-D37DAD80B750}|JobCatalogService\\JobCatalogService.csproj|d:\\jobportalproject\\jobportalsystem\\jobcatalogservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097373CB-FAA3-AD67-6941-D37DAD80B750}|JobCatalogService\\JobCatalogService.csproj|solutionrelative:jobcatalogservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097373CB-FAA3-AD67-6941-D37DAD80B750}|JobCatalogService\\JobCatalogService.csproj|d:\\jobportalproject\\jobportalsystem\\jobcatalogservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{097373CB-FAA3-AD67-6941-D37DAD80B750}|JobCatalogService\\JobCatalogService.csproj|solutionrelative:jobcatalogservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F156E0-1822-31F1-CD51-1DC7D4832754}|ApplicationService\\ApplicationService.csproj|d:\\jobportalproject\\jobportalsystem\\applicationservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{90F156E0-1822-31F1-CD51-1DC7D4832754}|ApplicationService\\ApplicationService.csproj|solutionrelative:applicationservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F465746A-A2E0-0013-6EA6-B03BA41B90F2}|AdminService\\AdminService.csproj|d:\\jobportalproject\\jobportalsystem\\adminservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F465746A-A2E0-0013-6EA6-B03BA41B90F2}|AdminService\\AdminService.csproj|solutionrelative:adminservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DDA886F-7022-E231-A5D2-8BDF0FBB44D6}|PaymentService\\PaymentService.csproj|d:\\jobportalproject\\jobportalsystem\\paymentservice\\services\\deductionruleseedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DDA886F-7022-E231-A5D2-8BDF0FBB44D6}|PaymentService\\PaymentService.csproj|solutionrelative:paymentservice\\services\\deductionruleseedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminDbContext.cs",
+              "DocumentMoniker": "D:\\JobPortalProject\\JobPortalSystem\\AdminService\\Data\\AdminDbContext.cs",
+              "RelativeDocumentMoniker": "AdminService\\Data\\AdminDbContext.cs",
+              "ToolTip": "D:\\JobPortalProject\\JobPortalSystem\\AdminService\\Data\\AdminDbContext.cs",
+              "RelativeToolTip": "AdminService\\Data\\AdminDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T11:15:27.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JobsController.cs",
+              "DocumentMoniker": "D:\\JobPortalProject\\JobPortalSystem\\JobCatalogService\\Controllers\\JobsController.cs",
+              "RelativeDocumentMoniker": "JobCatalogService\\Controllers\\JobsController.cs",
+              "ToolTip": "D:\\JobPortalProject\\JobPortalSystem\\JobCatalogService\\Controllers\\JobsController.cs",
+              "RelativeToolTip": "JobCatalogService\\Controllers\\JobsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T06:02:54.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CompaniesController.cs",
+              "DocumentMoniker": "D:\\JobPortalProject\\JobPortalSystem\\JobCatalogService\\Controllers\\CompaniesController.cs",
+              "RelativeDocumentMoniker": "JobCatalogService\\Controllers\\CompaniesController.cs",
+              "ToolTip": "D:\\JobPortalProject\\JobPortalSystem\\JobCatalogService\\Controllers\\CompaniesController.cs",
+              "RelativeToolTip": "JobCatalogService\\Controllers\\CompaniesController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T06:02:39.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\JobPortalProject\\JobPortalSystem\\JobCatalogService\\Program.cs",
+              "RelativeDocumentMoniker": "JobCatalogService\\Program.cs",
+              "ToolTip": "D:\\JobPortalProject\\JobPortalSystem\\JobCatalogService\\Program.cs",
+              "RelativeToolTip": "JobCatalogService\\Program.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T06:01:52.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\JobPortalProject\\JobPortalSystem\\JobCatalogService\\appsettings.json",
+              "RelativeDocumentMoniker": "JobCatalogService\\appsettings.json",
+              "ToolTip": "D:\\JobPortalProject\\JobPortalSystem\\JobCatalogService\\appsettings.json",
+              "RelativeToolTip": "JobCatalogService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-06T06:01:47.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\JobPortalProject\\JobPortalSystem\\ApplicationService\\appsettings.json",
+              "RelativeDocumentMoniker": "ApplicationService\\appsettings.json",
+              "ToolTip": "D:\\JobPortalProject\\JobPortalSystem\\ApplicationService\\appsettings.json",
+              "RelativeToolTip": "ApplicationService\\appsettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwB8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-29T09:56:01.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\JobPortalProject\\JobPortalSystem\\AdminService\\appsettings.json",
+              "RelativeDocumentMoniker": "AdminService\\appsettings.json",
+              "ToolTip": "D:\\JobPortalProject\\JobPortalSystem\\AdminService\\appsettings.json",
+              "RelativeToolTip": "AdminService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-27T17:08:11.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "D:\\JobPortalProject\\JobPortalSystem\\ApiGateway\\ocelot.json",
+              "RelativeDocumentMoniker": "ApiGateway\\ocelot.json",
+              "ToolTip": "D:\\JobPortalProject\\JobPortalSystem\\ApiGateway\\ocelot.json",
+              "RelativeToolTip": "ApiGateway\\ocelot.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJUBAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-27T04:03:37.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DeductionRuleSeedService.cs",
+              "DocumentMoniker": "D:\\JobPortalProject\\JobPortalSystem\\PaymentService\\Services\\DeductionRuleSeedService.cs",
+              "RelativeDocumentMoniker": "PaymentService\\Services\\DeductionRuleSeedService.cs",
+              "ToolTip": "D:\\JobPortalProject\\JobPortalSystem\\PaymentService\\Services\\DeductionRuleSeedService.cs",
+              "RelativeToolTip": "PaymentService\\Services\\DeductionRuleSeedService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T17:04:27.168Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1080,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

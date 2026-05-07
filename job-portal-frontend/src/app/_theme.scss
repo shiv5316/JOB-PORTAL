@@ -1,0 +1,17 @@
+@use '@angular/material' as mat;
+
+// Angular Material M3 theme using the mat.theme() API (Angular Material 21)
+// $violet-palette is the closest to indigo in Angular Material 21's palette set
+html {
+  @include mat.theme((
+    color: (
+      theme-type: light,
+      primary: mat.$violet-palette,
+    ),
+    typography: (
+      brand-family: 'Sora',
+      plain-family: 'DM Sans',
+    ),
+    density: (scale: 0)
+  ));
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "IdentityService\\IdentityService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "AdminService\\AdminService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ApiGateway\\ApiGateway.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ApplicationService\\ApplicationService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "JobCatalogService\\JobCatalogService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ResumeService\\ResumeService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "PaymentService\\PaymentService.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

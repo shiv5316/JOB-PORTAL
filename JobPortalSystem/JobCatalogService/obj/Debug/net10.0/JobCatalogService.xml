@@ -1,0 +1,59 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>JobCatalogService</name>
+    </assembly>
+    <members>
+        <member name="M:JobCatalogService.Controllers.CompaniesController.GetCompany(System.Guid)">
+            <summary>Get company profile.</summary>
+        </member>
+        <member name="M:JobCatalogService.Controllers.CompaniesController.GetReviews(System.Guid)">
+            <summary>Get company reviews.</summary>
+        </member>
+        <member name="M:JobCatalogService.Controllers.CompaniesController.AddReview(System.Guid,JobCatalogService.Models.DTOs.CreateReviewRequest)">
+            <summary>Submit a company review (JobSeeker only).</summary>
+        </member>
+        <member name="M:JobCatalogService.Controllers.CompaniesController.GetMyCompanies">
+            <summary>Get companies created by the current recruiter.</summary>
+        </member>
+        <member name="M:JobCatalogService.Controllers.CompaniesController.CreateCompany(JobCatalogService.Models.DTOs.CreateCompanyRequest)">
+            <summary>Create a new company.</summary>
+        </member>
+        <member name="T:JobCatalogService.Data.Migrations.InitialCreate">
+            <inheritdoc />
+        </member>
+        <member name="M:JobCatalogService.Data.Migrations.InitialCreate.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:JobCatalogService.Data.Migrations.InitialCreate.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:JobCatalogService.Data.Migrations.InitialCreate.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:JobCatalogService.Data.Migrations.AddCompanyCreatedByRecruiterId">
+            <inheritdoc />
+        </member>
+        <member name="M:JobCatalogService.Data.Migrations.AddCompanyCreatedByRecruiterId.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:JobCatalogService.Data.Migrations.AddCompanyCreatedByRecruiterId.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:JobCatalogService.Data.Migrations.AddCompanyCreatedByRecruiterId.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:JobCatalogService.Services.RsaKeyProvider">
+            <summary>
+            Lazily fetches and caches the RSA public key from IdentityService.
+            GetKey() is synchronous so it can be used in IssuerSigningKeyResolver.
+            </summary>
+        </member>
+        <member name="M:JobCatalogService.Services.RsaKeyProvider.#ctor(Microsoft.Extensions.Configuration.IConfiguration,Microsoft.Extensions.Logging.ILogger{JobCatalogService.Services.RsaKeyProvider})">
+            <summary>
+            Lazily fetches and caches the RSA public key from IdentityService.
+            GetKey() is synchronous so it can be used in IssuerSigningKeyResolver.
+            </summary>
+        </member>
+    </members>
+</doc>

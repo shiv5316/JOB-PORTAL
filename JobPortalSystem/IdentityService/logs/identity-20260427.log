@@ -1,0 +1,10 @@
+{"@t":"2026-04-27T04:00:08.4977164Z","@mt":"User profile is available. Using '{FullName}' as key repository and Windows DPAPI to encrypt keys at rest.","FullName":"C:\\Users\\HP\\AppData\\Local\\ASP.NET\\DataProtection-Keys","EventId":{"Id":63,"Name":"UsingProfileAsKeyRepositoryWithDPAPI"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager"}
+{"@t":"2026-04-27T04:00:09.5460878Z","@mt":"Now listening on: {address}","address":"http://localhost:5001","EventId":{"Id":14,"Name":"ListeningOnAddress"},"SourceContext":"Microsoft.Hosting.Lifetime"}
+{"@t":"2026-04-27T04:00:09.8802268Z","@mt":"Application started. Press Ctrl+C to shut down.","SourceContext":"Microsoft.Hosting.Lifetime"}
+{"@t":"2026-04-27T04:00:09.8829834Z","@mt":"Hosting environment: {EnvName}","EnvName":"Development","SourceContext":"Microsoft.Hosting.Lifetime"}
+{"@t":"2026-04-27T04:00:09.8833165Z","@mt":"Content root path: {ContentRoot}","ContentRoot":"D:\\JobPortalBackend\\JobPortalSystem\\IdentityService","SourceContext":"Microsoft.Hosting.Lifetime"}
+{"@t":"2026-04-27T17:03:49.3240960Z","@mt":"User profile is available. Using '{FullName}' as key repository and Windows DPAPI to encrypt keys at rest.","FullName":"C:\\Users\\HP\\AppData\\Local\\ASP.NET\\DataProtection-Keys","EventId":{"Id":63,"Name":"UsingProfileAsKeyRepositoryWithDPAPI"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager"}
+{"@t":"2026-04-27T17:03:50.0116150Z","@mt":"Now listening on: {address}","address":"http://localhost:5001","EventId":{"Id":14,"Name":"ListeningOnAddress"},"SourceContext":"Microsoft.Hosting.Lifetime"}
+{"@t":"2026-04-27T17:03:50.5405668Z","@mt":"Application started. Press Ctrl+C to shut down.","SourceContext":"Microsoft.Hosting.Lifetime"}
+{"@t":"2026-04-27T17:03:50.5452198Z","@mt":"Hosting environment: {EnvName}","EnvName":"Development","SourceContext":"Microsoft.Hosting.Lifetime"}
+{"@t":"2026-04-27T17:03:50.5486297Z","@mt":"Content root path: {ContentRoot}","ContentRoot":"D:\\JobPortalBackend\\JobPortalSystem\\IdentityService","SourceContext":"Microsoft.Hosting.Lifetime"}

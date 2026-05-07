@@ -1,0 +1,263 @@
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\appsettings.Development.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\appsettings.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.staticwebassets.endpoints.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.exe
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ocelot.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.deps.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.runtimeconfig.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.pdb
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.xml
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\FluentValidation.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\IPAddressRange.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.MiddlewareAnalysis.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.Extensions.DiagnosticAdapter.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Newtonsoft.Json.Bson.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Ocelot.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.AspNetCore.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Extensions.Hosting.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Extensions.Logging.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Formatting.Compact.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Settings.Configuration.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Sinks.Console.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Sinks.Debug.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Sinks.File.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.csproj.AssemblyReference.cache
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.AssemblyInfoInputs.cache
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.AssemblyInfo.cs
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.csproj.CoreCompileInputs.cache
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.MvcApplicationPartsAssemblyInfo.cs
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.MvcApplicationPartsAssemblyInfo.cache
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.sourcelink.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\scopedcss\bundle\ApiGateway.styles.css
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.build.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.development.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\swae.build.ex.cache
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.csproj.Up2Date
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\refint\ApiGateway.dll
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.xml
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.pdb
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.genruntimeconfig.cache
+C:\Sprint Job Portal Github Remote\Job_Portal_Sprint\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ref\ApiGateway.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\appsettings.json
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.staticwebassets.endpoints.json
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.exe
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ocelot.json
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.deps.json
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.runtimeconfig.json
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.pdb
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.xml
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\FluentValidation.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\IPAddressRange.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.MiddlewareAnalysis.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.Extensions.DiagnosticAdapter.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Newtonsoft.Json.Bson.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Ocelot.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.AspNetCore.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Extensions.Hosting.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Extensions.Logging.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Formatting.Compact.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Settings.Configuration.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Sinks.Console.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Sinks.Debug.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Sinks.File.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.csproj.AssemblyReference.cache
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.AssemblyInfoInputs.cache
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.AssemblyInfo.cs
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.csproj.CoreCompileInputs.cache
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\scopedcss\bundle\ApiGateway.styles.css
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.csproj.Up2Date
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\refint\ApiGateway.dll
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.xml
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.pdb
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.genruntimeconfig.cache
+C:\Users\Karan\Desktop\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ref\ApiGateway.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\appsettings.Development.json
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\appsettings.json
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.staticwebassets.endpoints.json
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.exe
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ocelot.json
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.deps.json
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.runtimeconfig.json
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.pdb
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.xml
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\FluentValidation.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\IPAddressRange.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.MiddlewareAnalysis.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.Extensions.DiagnosticAdapter.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Newtonsoft.Json.Bson.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Ocelot.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.AspNetCore.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Extensions.Hosting.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Extensions.Logging.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Formatting.Compact.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Settings.Configuration.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Sinks.Console.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Sinks.Debug.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Sinks.File.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.csproj.AssemblyReference.cache
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.GeneratedMSBuildEditorConfig.editorconfig
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.AssemblyInfoInputs.cache
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.AssemblyInfo.cs
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.csproj.CoreCompileInputs.cache
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.MvcApplicationPartsAssemblyInfo.cs
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.MvcApplicationPartsAssemblyInfo.cache
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\scopedcss\bundle\ApiGateway.styles.css
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.build.json
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.development.json
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\swae.build.ex.cache
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.csproj.Up2Date
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\refint\ApiGateway.dll
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.xml
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.pdb
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.genruntimeconfig.cache
+D:\JobPortalBackend\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ref\ApiGateway.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\appsettings.Development.json
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\appsettings.json
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.staticwebassets.endpoints.json
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.exe
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ocelot.json
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.deps.json
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.runtimeconfig.json
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.pdb
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\ApiGateway.xml
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\FluentValidation.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\IPAddressRange.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.MiddlewareAnalysis.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.Extensions.DiagnosticAdapter.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Newtonsoft.Json.Bson.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Ocelot.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.AspNetCore.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Extensions.Hosting.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Extensions.Logging.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Formatting.Compact.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Settings.Configuration.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Sinks.Console.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Sinks.Debug.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Serilog.Sinks.File.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.csproj.AssemblyReference.cache
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.GeneratedMSBuildEditorConfig.editorconfig
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.AssemblyInfoInputs.cache
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.AssemblyInfo.cs
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.csproj.CoreCompileInputs.cache
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.MvcApplicationPartsAssemblyInfo.cs
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.MvcApplicationPartsAssemblyInfo.cache
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\scopedcss\bundle\ApiGateway.styles.css
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.build.json
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.development.json
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\swae.build.ex.cache
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.csproj.Up2Date
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\refint\ApiGateway.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.xml
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.pdb
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ApiGateway.genruntimeconfig.cache
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\ref\ApiGateway.dll
+D:\JobPortalProject\JobPortalSystem\ApiGateway\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
